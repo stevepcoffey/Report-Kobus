@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watkins Mechanical results</title>
+<meta name="claude:search" content="Client results dashboard prepared by Kobus Digital for Watkins Mechanical, covering Sep 12 to Dec 10, 2026. Tabs for overview, paid ads, email, organic social, timeline and next steps, with charts, a booking-rate estimator and a period switcher. Dark green liquid glass panels with terracotta and cream accents. Also called a marketing report or ads performance scorecard.">
+<style>
+:root{ /* layout: floating glass nav, client strip, tabbed glass panels on a blurred brand-colour backdrop. single theme by choice. */
+  --green:#082C26; --green-2:#0E3B33; --terra:#C65535; --terra-lt:#EC8A69; --cream:#EAEBE4; --muted:rgba(234,235,228,.66);
+  --glass:rgba(234,235,228,.075); --glass-2:rgba(234,235,228,.13); --line:rgba(234,235,228,.2); --good:#8ED6AE; --warn:#F2BC6B;
+  --font:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif; --r:22px; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--green);color:var(--cream);font-family:var(--font);font-size:15px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.kd h1,.kd h2,.kd h3,.kd p{margin:0} .kd h1,.kd h2,.kd h3{text-wrap:balance;letter-spacing:-.035em;line-height:1.1}
+.num{font-variant-numeric:tabular-nums}
+.glass{background:linear-gradient(140deg,var(--glass-2),var(--glass) 45%,rgba(234,235,228,.04));border:1px solid var(--line);border-radius:var(--r);
+  -webkit-backdrop-filter:blur(26px) saturate(150%);backdrop-filter:blur(26px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -1px 0 rgba(0,0,0,.18),0 18px 50px rgba(0,0,0,.28)}
+.kd button{font:inherit;color:inherit;cursor:pointer} .kd a{color:var(--cream)}
+.kd :focus-visible{outline:2px solid var(--terra-lt);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:radial-gradient(1200px 700px at 85% -10%,#12463c,transparent 60%),var(--green)}
+.bg i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.85}
+.bg i:nth-child(1){width:520px;height:520px;left:-140px;top:-160px;background:var(--terra)}
+.bg i:nth-child(2){width:420px;height:420px;right:-90px;top:34%;background:#B9BDB0;opacity:.34}
+.bg i:nth-child(3){width:560px;height:560px;left:22%;bottom:-300px;background:var(--terra);opacity:.5}
+.bg i:nth-child(4){width:300px;height:300px;left:48%;top:14%;background:#1F7A66;opacity:.55}
+.kd{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:18px 16px 56px;display:flex;flex-direction:column;gap:18px}
+</style>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="kd">
+
+<style>
+.nav{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:999px;position:sticky;top:10px;z-index:5}
+.nav .brand{display:flex;align-items:center;gap:8px;padding:0 8px 0 6px;flex:none}
+.nav .brand img{height:30px;width:auto;display:block}
+.tabs{display:flex;gap:6px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none;justify-content:safe center}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.06);font-size:14px;white-space:nowrap;transition:background .2s}
+.tabs a:hover{background:rgba(234,235,228,.16)}
+.tabs a[aria-current="page"]{background:var(--cream);color:var(--green);border-color:var(--cream);font-weight:600}
+.pager{display:flex;align-items:center;gap:6px;flex:none}
+.pager button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:rgba(234,235,228,.08);font-size:16px;line-height:1}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager .lbl{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.08);font-size:13px;white-space:nowrap}
+@media (max-width:860px){.nav{flex-wrap:wrap;border-radius:26px}.tabs{order:3;flex-basis:100%;justify-content:flex-start}.pager{margin-left:auto}}
+</style>
+<nav class="nav glass" aria-label="Report sections">
+  <div class="brand"><img src="data:image/png;base64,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" alt="Kobus Digital"></div>
+  <div class="tabs" id="tabs">
+    <a href="#overview">Overview</a><a href="#ads">Paid ads</a><a href="#email">Email</a><a href="#social">Organic social</a><a href="#timeline">Timeline</a><a href="#next">What's next</a><a href="#engine">Campaign plan</a>
+  </div>
+  <div class="pager" aria-label="Reporting period">
+    <button type="button" id="per-prev" aria-label="Previous period">&#8249;</button>
+    <span class="lbl num" id="per-lbl">Sep 12 – Dec 10, 2026</span>
+    <button type="button" id="per-next" aria-label="Next period">&#8250;</button>
+  </div>
+</nav>
+
+<style>
+.client{display:flex;align-items:center;gap:18px;padding:18px 22px;flex-wrap:wrap}
+.client .logo{background:var(--cream);border-radius:16px;padding:10px 14px;flex:none}
+.client .logo img{height:44px;display:block}
+.client h1{font-size:clamp(26px,4vw,40px);font-weight:700}
+.client .sub{color:var(--muted);font-size:14px;margin-top:4px}
+.client .right{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.07);font-size:13px;white-space:nowrap}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.pill.good::before{background:var(--good)} .pill.warn::before{background:var(--warn)} .pill.plain::before{display:none}
+.banner{padding:14px 20px;display:none;border-color:rgba(242,188,107,.5)}
+body.period-next .banner{display:block}
+</style>
+<header class="client glass">
+  <div>
+    <h1>Watkins Mechanical</h1>
+    <p class="sub" id="hdr-sub">Launch period results</p>
+  </div>
+</header>
+<div class="banner glass" id="banner" role="status"><strong>Dec 11 onward is in progress.</strong> Results for this period post with your next report. Below is the plan we are working to. Use the left arrow to return to the launch period.</div>
+
+<style>
+.view{display:flex;flex-direction:column;gap:18px}
+.js .view{display:none} .js .view.on{display:flex}
+.view>h2{font-size:26px;font-weight:700;padding:6px 6px 0}
+.view>.lede{color:var(--muted);padding:0 6px;max-width:68ch;margin-top:-10px}
+.grid{display:grid;gap:18px}
+.g6{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.card h3{font-size:18px;font-weight:700}
+.card .cap{color:var(--muted);font-size:13px}
+.tile{padding:16px 18px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.tile .k{font-size:13px;color:var(--muted)}
+.tile .v{font-size:32px;font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.tile .n{font-size:12.5px;color:var(--muted)}
+.tile.hero{background:linear-gradient(140deg,rgba(198,85,53,.75),rgba(198,85,53,.38));border-color:rgba(236,138,105,.7)}
+.tile.hero .k,.tile.hero .n{color:rgba(234,235,228,.9)}
+.say{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.say li{padding:12px 14px;border-radius:14px;background:rgba(8,44,38,.42);border:1px solid var(--line);border-left:4px solid var(--good)}
+.say li.warn{border-left-color:var(--warn)} .say li.ask{border-left-color:var(--terra-lt)}
+.say b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:2px}
+.donut{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.donut svg{width:170px;height:170px;flex:none}
+.legend{display:flex;flex-direction:column;gap:10px;flex:1;min-width:180px}
+.legend div{display:flex;align-items:center;gap:10px;font-size:14px}
+.legend i{width:12px;height:12px;border-radius:4px;flex:none}
+.legend span:last-child{margin-left:auto;font-weight:700}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+.tbl th{text-align:left;font-weight:600;color:var(--muted);font-size:12.5px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 10px;border-bottom:1px solid rgba(234,235,228,.1);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;align-items:start}
+.calc label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+.calc input[type=range]{width:100%;accent-color:var(--terra)}
+.calc input[type=number]{width:100%;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(8,44,38,.5);color:var(--cream);font:inherit}
+.calc .out{display:flex;gap:22px;flex-wrap:wrap}
+.calc .out div{min-width:110px} .calc .out b{display:block;font-size:28px;letter-spacing:-.04em;line-height:1.1}
+.calc .out span{font-size:12.5px;color:var(--muted)}
+</style>
+<main>
+<section class="view on" id="overview">
+  <h2>What your budget produced</h2>
+  <div class="grid g6">
+    <div class="tile glass hero"><span class="k">Paid leads</span><span class="v num">37</span><span class="n">From your AC repair ads</span></div>
+    <div class="tile glass"><span class="k">Meta ad spend</span><span class="v num">$842.27</span><span class="n">Facebook and Instagram</span></div>
+    <div class="tile glass"><span class="k">Emails to past customers</span><span class="v num">295</span><span class="n">1 reply so far</span></div>
+    <div class="tile glass"><span class="k">Facebook posts</span><span class="v num">27</span><span class="n">More than most similar businesses</span></div>
+  </div>
+  <div class="grid g2">
+    <div class="card glass" id="leads-by-channel">
+      <h3>Where your leads came from</h3>
+      <div class="donut">
+        <svg class="ringsvg" viewBox="0 0 160 160" role="img" aria-label="37 leads: Meta Ads 35, Google Search 2, heating campaign 0">
+          <circle cx="80" cy="80" r="60" fill="none" stroke="#C65535" stroke-opacity=".14" stroke-width="16"/>
+          <circle cx="80" cy="80" r="60" fill="none" stroke="#C65535" stroke-width="16" stroke-dasharray="353.62 376.99" transform="rotate(-90 80 80)"><title>Meta Ads: 35 leads (95%)</title></circle>
+          <circle cx="80" cy="80" r="60" fill="none" stroke="#C65535" stroke-opacity=".45" stroke-width="16" stroke-dasharray="17.38 376.99" stroke-dashoffset="-356.62" transform="rotate(-90 80 80)"><title>Google Search: 2 leads (5%)</title></circle>
+          <text x="80" y="84" text-anchor="middle" fill="#EAEBE4" font-size="36" font-weight="700" letter-spacing="-1.5">37</text>
+          <text x="80" y="102" text-anchor="middle" fill="rgba(234,235,228,.7)" font-size="10.5">total leads</text>
+        </svg>
+        <div class="legend">
+          <div><i style="background:#C65535"></i><span>Meta Ads</span><span class="num">35</span></div>
+          <div><i style="background:rgba(198,85,53,.45)"></i><span>Google Search</span><span class="num">2</span></div>
+          <div><i style="background:rgba(198,85,53,.14)"></i><span>Heating campaign</span><span class="num">0</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="card glass">
+      <h3>The short version</h3>
+      <ul class="say">
+        <li><b>Working</b>One Meta ad produced 33 results at $14.18 each.</li>
+        <li class="warn"><b>Needs attention</b>Some Meta leads were not serious. The lead form now asks more qualifying questions.</li>
+        <li class="ask"><b>Next</b>Fewer, better leads that turn into booked jobs. <a href="#next">See the plan</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="card glass">
+    <h3>What does a booked job cost you?</h3>
+    <p class="cap">Set the share of your 35 Meta leads that became jobs. This is an estimate from your numbers, using Meta spend only.</p>
+    <div class="calc">
+      <div>
+        <label for="rate">Share of leads that booked: <strong id="rate-out" class="num">20%</strong></label>
+        <input type="range" id="rate" min="5" max="60" step="5" value="20">
+        <label for="job" style="margin-top:14px">Average job value in dollars (optional)</label>
+        <input type="number" id="job" min="0" step="50" inputmode="numeric">
+      </div>
+      <div class="out">
+        <div><b class="num" id="o-jobs">7</b><span>booked jobs</span></div>
+        <div><b class="num" id="o-cpj">$120.32</b><span>ad cost per booked job</span></div>
+        <div id="o-rev-w" hidden><b class="num" id="o-rev"></b><span>estimated revenue</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hbar{display:flex;flex-direction:column;gap:12px}
+.hbar .row{display:grid;grid-template-columns:minmax(110px,190px) 1fr auto;gap:12px;align-items:center;font-size:14px}
+.hbar .track{height:16px;border-radius:999px;background:rgba(234,235,228,.1);overflow:hidden}
+.hbar .fill{height:100%;border-radius:999px;background:var(--terra);min-width:0}
+.hbar .fill.alt{background:var(--cream)} .hbar .fill.dim{background:rgba(234,235,228,.45)}
+.hbar .val{font-weight:700;min-width:64px;text-align:right}
+.split{display:flex;height:34px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.split div{display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden}
+.split .a{background:var(--terra);width:55.6%} .split .b{background:rgba(234,235,228,.22);width:44.4%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+.facts div{padding:10px 12px;border-radius:14px;background:rgba(8,44,38,.42);border:1px solid var(--line)}
+.facts b{display:block;font-size:20px;letter-spacing:-.03em} .facts span{font-size:12.5px;color:var(--muted)}
+.note{padding:14px 18px;font-size:13.5px;color:var(--muted)}
+</style>
+<section class="view" id="ads">
+  <h2>Paid ads</h2>
+  <div class="grid g6">
+    <div class="tile glass hero"><span class="k">Cost per Meta lead</span><span class="v num">$24.06</span><span class="n">$842.27 spend ÷ 35 leads</span></div>
+    <div class="tile glass"><span class="k">Times your ads were shown</span><span class="v num">63,591</span><span class="n">Meta impressions</span></div>
+    <div class="tile glass"><span class="k">Cost per 1,000 views</span><span class="v num">$13.25</span><span class="n">Average CPM</span></div>
+    <div class="tile glass"><span class="k">Ads running</span><span class="v num">43</span><span class="n">Sharing one budget</span></div>
+  </div>
+  <div class="card glass" id="ads-top">
+    <h3>One ad earned most of the budget</h3>
+    <div class="split" role="img" aria-label="Top ad $468.09, all other ads $374.18">
+      <div class="a num" title="Top ad: $468.09 (56%)">Top ad $468.09</div><div class="b num" title="Other 42 ads: $374.18 (44%)">Other 42 ads $374.18</div>
+    </div>
+    <div class="facts">
+      <div><b class="num">Nov 13</b><span>Top ad started</span></div>
+      <div><b class="num">10,006</b><span>Accounts reached</span></div>
+      <div><b class="num">33</b><span>Results</span></div>
+      <div><b class="num">$14.18</b><span>Cost per result</span></div>
+    </div>
+    <p class="cap">The top ad is the AC repair dynamic product ad. Meta moves delivery toward the strongest ad when several share a budget.</p>
+  </div>
+  <div class="card glass">
+    <h3>By campaign</h3>
+    <ul class="say">
+      <li class="warn"><b>Meta · 35 leads</b>Most enquiries came from here, but some were not serious. The lead form now filters harder, so your team gets fewer wasted calls.</li>
+      <li class="ask"><b>Google Search · 2 leads</b>The most room to grow. We are refining keywords and ad copy.</li>
+      <li class="warn"><b>Heating · 0 leads</b>Most likely seasonal timing. Demand should rise through the winter.</li>
+    </ul>
+    <p class="cap">Google Ads spend is not in this period's report, so spend on this page is Meta only.</p>
+  </div>
+</section>
+
+<style>
+.acc details{border-bottom:1px solid var(--line)}
+.acc details:last-child{border-bottom:0}
+.acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:center;padding:14px 2px;font-size:17px;font-weight:600;letter-spacing:-.02em}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::before{content:"+";font-weight:400;font-size:20px;line-height:1}
+.acc details[open] summary::before{content:"–"}
+.acc .body{padding:0 2px 16px 30px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.acc .body b{color:var(--cream)}
+</style>
+<section class="view" id="email">
+  <h2>Email to past customers</h2>
+  <p class="lede">A five-email sequence to customers who have not booked recently.</p>
+  <div class="grid g2">
+    <div class="card glass" id="email-steps">
+      <h3>295 emails sent, 1 reply</h3>
+      <div class="hbar">
+        <div class="row"><span>1. Reconnecting</span><div class="track"><div class="fill" style="width:100%" title="Email 1: 161 sent"></div></div><span class="val num">161</span></div>
+        <div class="row"><span>2. Exclusive Savings</span><div class="track"><div class="fill" style="width:55.3%" title="Email 2: 89 sent"></div></div><span class="val num">89</span></div>
+        <div class="row"><span>3. Upgrading</span><div class="track"><div class="fill" style="width:28%" title="Email 3: 45 sent"></div></div><span class="val num">45</span></div>
+        <div class="row"><span>4. Education</span><div class="track"></div><span class="val" style="font-weight:400;color:var(--muted)">not sent</span></div>
+        <div class="row"><span>5. Reassurance</span><div class="track"></div><span class="val" style="font-weight:400;color:var(--muted)">not sent</span></div>
+      </div>
+    </div>
+    <div class="card glass">
+      <h3>What this tells us</h3>
+      <ul class="say">
+        <li class="warn"><b>The list is the problem, not the message</b>Most old addresses no longer work, so the count drops at each step. The one reply came from a client who has moved out of state.</li>
+        <li class="ask"><b>What unlocks this channel</b>A current customer list before emails 4 and 5 go out.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card glass">
+    <h3>What each email says</h3>
+    <div class="acc">
+      <details><summary><span>1. Reconnecting</span></summary><div class="body"><p><b>Subject:</b> It's Been a While! Let's Get You Back to Comfort!</p><p>Welcomes past clients back and covers maintenance, repairs and system upgrades.</p></div></details>
+      <details><summary><span>2. Exclusive Savings</span></summary><div class="body"><p><b>Subject:</b> Save on HVAC Repairs &amp; Keep Your System Running Strong!</p><p>Promotes the Preventive Maintenance Program: 10% off equipment repairs, 5% off qualifying ductwork, replacements and installations, and no overtime charges for members.</p></div></details>
+      <details><summary><span>3. Upgrading</span></summary><div class="body"><p><b>Subject:</b> Is Your HVAC System Costing You More Than It Should?</p><p>Makes the case for an energy-efficient replacement, with flexible financing for qualifying customers.</p></div></details>
+      <details><summary><span>4. Education</span></summary><div class="body"><p><b>Subject:</b> Small HVAC Problems Can Turn Into Costly Repairs!</p><p>Explains how inspections and preventive maintenance stop small issues becoming big repairs.</p></div></details>
+      <details><summary><span>5. Reassurance</span></summary><div class="body"><p><b>Subject:</b> Your Comfort Matters. We're Just a Call Away!</p><p>A friendly, no-pressure final check-in covering repairs, maintenance and upgrades.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="social">
+  <h2>Organic social</h2>
+  <p class="lede">27 Facebook posts from Sep 10 to Dec 9.</p>
+  <div class="grid g2">
+    <div class="card glass" id="social-bench">
+      <h3>You post more than similar businesses</h3>
+      <div class="hbar">
+        <div class="row"><span>Watkins Mechanical</span><div class="track"><div class="fill" style="width:100%" title="Watkins Mechanical: 21 posts and stories"></div></div><span class="val num">21</span></div>
+        <div class="row"><span>Top quarter</span><div class="track"><div class="fill dim" style="width:76.2%" title="Top quarter of similar businesses: 16 or more"></div></div><span class="val num">16+</span></div>
+        <div class="row"><span>Median</span><div class="track"><div class="fill dim" style="width:28.6%" title="Median similar business: 6"></div></div><span class="val num">6</span></div>
+      </div>
+      <p class="cap">Posts and stories in the last 28 days, Home Services benchmark.</p>
+    </div>
+    <div class="card glass" id="social-posts">
+      <h3>Viewers per post</h3>
+      <div class="hbar">
+        <div class="row"><span>Thanksgiving gratitude post</span><div class="track"><div class="fill" style="width:100%" title="A heart full of gratitude this Thanksgiving: 283 viewers, 384 views, 5 likes"></div></div><span class="val num">283</span></div>
+        <div class="row"><span>Installation post</span><div class="track"><div class="fill" style="width:85.2%" title="Another Installation, Another Reason to Be Thankful: 241 viewers, 312 views, 9 likes, 1 comment"></div></div><span class="val num">241</span></div>
+        <div class="row"><span>Top 10 posts, average</span><div class="track"><div class="fill dim" style="width:64.7%" title="183 viewers on average"></div></div><span class="val num">183</span></div>
+      </div>
+      <p class="cap">Crew spotlights and before-and-after installations get the best response.</p>
+    </div>
+  </div>
+  <div class="card glass">
+    <ul class="say">
+      <li class="ask"><b>The opportunity</b>Put a small budget behind the best installation posts to turn that reach into enquiries.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;height:96px;margin:6px 14px 0}
+.tl .bar{position:absolute;left:0;right:0;top:44px;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--terra),var(--cream))}
+.tl button{position:absolute;top:33px;width:28px;height:28px;margin-left:-14px;border-radius:50%;border:2px solid var(--cream);background:var(--green);padding:0}
+.tl button[aria-pressed="true"]{background:var(--terra);box-shadow:0 0 0 6px rgba(198,85,53,.35)}
+.tl .tick{position:absolute;top:68px;font-size:12px;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.tl .tick.l{transform:none} .tl .tick.r{transform:translateX(-100%)}
+.tl .mo{position:absolute;top:8px;font-size:12px;color:var(--muted)}
+.tl-detail{padding:14px 16px;border-radius:14px;background:rgba(8,44,38,.42);border:1px solid var(--line);min-height:76px}
+.tl-detail b{display:block;font-size:17px;letter-spacing:-.02em}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--good);margin-top:7px;flex:none}
+</style>
+<section class="view" id="timeline">
+  <h2>Timeline</h2>
+  <div class="card glass">
+    <p class="cap">Select a point to see what happened.</p>
+    <div class="tl" id="tl">
+      <span class="mo" style="left:0">Sep</span><span class="mo" style="left:22%">Oct</span><span class="mo" style="left:56%">Nov</span><span class="mo" style="left:89%">Dec</span>
+      <div class="bar"></div>
+      <button type="button" style="left:0%" data-i="0" aria-pressed="false" aria-label="Sep 10"></button>
+      <button type="button" style="left:2.2%" data-i="1" aria-pressed="false" aria-label="Sep 12"></button>
+      <button type="button" style="left:70.3%" data-i="2" aria-pressed="true" aria-label="Nov 13"></button>
+      <button type="button" style="left:100%" data-i="3" aria-pressed="false" aria-label="Dec 10"></button>
+      <span class="tick l" style="left:0">Sep 10–12</span><span class="tick" style="left:70.3%">Nov 13</span><span class="tick r" style="left:100%">Dec 10</span>
+    </div>
+    <div class="tl-detail" id="tl-detail" aria-live="polite"><b>Nov 13 · Your best ad goes live</b><span>The AC repair dynamic product ad launches. By Dec 10 it had spent $468.09, reached 10,006 accounts and produced 33 results at $14.18 each.</span></div>
+  </div>
+  <div class="card glass">
+    <h3>What we set up this period</h3>
+    <ul class="steps">
+      <li>Google Ads account and AC repair search campaigns.</li>
+      <li>Meta Ads account and AC repair lead campaigns targeting Beaufort, SC.</li>
+      <li>Heating campaign, ready for the season.</li>
+      <li>More qualifying questions on the Meta lead form.</li>
+      <li>Five-email sequence to past customers, with emails 1–3 sent.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.plan .card .tag{align-self:flex-start}
+.plan .why{color:var(--muted);font-size:14px}
+.contact{display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center}
+.todo{list-style:none;margin:0;padding:0}
+.todo li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid rgba(234,235,228,.12)}
+.todo li:first-child{padding-top:0} .todo li:last-child{border-bottom:0;padding-bottom:0}
+.todo .pill{justify-self:start} .todo b{display:block;font-size:16px;letter-spacing:-.02em} .todo div span{color:var(--muted);font-size:14px}
+@media (max-width:480px){.todo li{grid-template-columns:1fr;gap:6px}}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;padding:4px 8px}
+</style>
+<section class="view plan" id="next">
+  <h2>What we are doing next</h2>
+  <p class="lede">The goal shifts from more leads to better leads that become paying customers.</p>
+  <div class="card glass">
+    <ul class="todo">
+      <li><span class="pill plain">Meta Ads</span><div><b>Track leads through to booked jobs</b><span>So budget follows revenue, not just enquiries.</span></div></li>
+      <li><span class="pill plain">Meta Ads</span><div><b>Back the winning ad and test fresh creative</b><span>Installation and crew content first.</span></div></li>
+      <li><span class="pill plain">Google Search</span><div><b>New keywords and ad copy</b><span>To reach more people already looking for help.</span></div></li>
+      <li><span class="pill plain">Heating</span><div><b>Adjust as winter demand grows</b><span>Keywords and creative follow the season.</span></div></li>
+      <li><span class="pill plain">Email</span><div><b>Clean the list, then send emails 4 and 5</b><span>Remove dead addresses and add recent customers.</span></div></li>
+      <li><span class="pill plain">Social</span><div><b>Boost the best installation posts</b><span>A small budget to reach more local homeowners.</span></div></li>
+    </ul>
+  </div>
+  <div class="card glass">
+    <h3>Two things we need from you</h3>
+    <ul class="say">
+      <li class="ask">A current list of past customers with working email addresses.</li>
+      <li class="ask">Which leads booked, and which were not serious.</li>
+    </ul>
+    <div class="contact"><strong>Questions</strong><a href="mailto:steve@kobusdigital.com">steve@kobusdigital.com</a><a href="mailto:angelica@kobusdigital.com">angelica@kobusdigital.com</a></div>
+  </div>
+</section>
+<style>
+.eng{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:860px){.eng{grid-template-columns:1fr}}
+.flow{display:flex;flex-direction:column;align-items:center;padding:26px 18px}
+.kd .fn{width:100%;max-width:360px;text-align:center;padding:13px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(234,235,228,.09);display:flex;flex-direction:column;gap:2px;transition:background .15s,border-color .15s}
+.fn b{font-size:15.5px;letter-spacing:-.02em} .fn span{font-size:12.5px;color:var(--muted);line-height:1.35}
+.fn small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt);font-weight:600}
+.fn:hover{background:rgba(234,235,228,.16)}
+.fn[aria-pressed="true"]{border-color:var(--cream);background:rgba(234,235,228,.22);box-shadow:0 0 0 3px rgba(234,235,228,.14)}
+.fn.start{border-radius:999px;background:var(--cream);color:var(--green);max-width:440px} .fn.start span{color:rgba(8,44,38,.75)}
+.fn.start:hover,.fn.start[aria-pressed="true"]{background:#fff}
+.fn.win{background:rgba(142,214,174,.2);border-color:var(--good)} .fn.win:hover,.fn.win[aria-pressed="true"]{background:rgba(142,214,174,.32)}
+.ar{width:2px;height:26px;background:rgba(234,235,228,.45);position:relative;flex:none}
+.ar::after{content:"";position:absolute;left:-4px;bottom:-1px;border:5px solid transparent;border-top:7px solid rgba(234,235,228,.7);border-bottom:0}
+.ar.stem{height:16px}.ar.stem::after{display:none}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:720px}
+.paths>div{display:flex;flex-direction:column;align-items:center;min-width:0}
+.paths .fn{max-width:none;flex:1;justify-content:center;padding:14px 10px}
+.pm{width:100%;max-width:720px;height:2px;background:linear-gradient(rgba(234,235,228,.45),rgba(234,235,228,.45)) center/calc(66.67% - 6px) 100% no-repeat}
+@media (max-width:560px){.paths{grid-template-columns:1fr;gap:8px}.paths .ar,.pm{display:none}.flow>.ar.stem{display:none}}
+.det{position:sticky;top:84px;gap:12px}
+.det dl{margin:0;display:grid;grid-template-columns:1fr;gap:10px;font-size:14px}
+.det dt{color:var(--terra-lt);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600} .det dd{margin:2px 0 0}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;padding:0 4px}
+.kd .subnav button{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.06);font-size:13px}
+.kd .subnav button:hover{background:rgba(234,235,228,.16)}
+.blk{display:flex;flex-direction:column;gap:18px;scroll-margin-top:96px}
+.blk>h3{font-size:22px;font-weight:700;padding:14px 6px 0} .blk>.lede{color:var(--muted);padding:0 6px;max-width:70ch;margin-top:-10px}
+.hero{padding:30px 26px;gap:14px} .hero h3{font-size:clamp(28px,4.4vw,46px);font-weight:700}
+.hero p{max-width:62ch;font-size:16px}
+.kd .cta{align-self:flex-start;padding:11px 20px;border-radius:999px;border:0;background:var(--terra);color:#fff;font-weight:600}
+.kd .cta:hover{background:#D9663F}
+.q b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt);font-weight:600}
+.q strong{font-size:17px;letter-spacing:-.02em;line-height:1.25}
+.tag{display:inline-block;align-self:flex-start;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line)}
+.tag.rep{color:var(--good);border-color:rgba(142,214,174,.5)} .tag.pro{color:var(--warn);border-color:rgba(242,188,107,.5)} .tag.unk{color:var(--muted)}
+.ev .big{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1.05}
+.ev p,.wk p,.ro p,.ai p{font-size:14px;color:rgba(234,235,228,.86)}
+.wk b.d,.ro b.d{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt)}
+.prev{border:1px dashed rgba(234,235,228,.45);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px;background:rgba(8,44,38,.35)}
+.prev .ph{border-radius:12px;border:1px solid var(--line);padding:22px 14px;text-align:center;color:var(--muted);font-size:13px;background:rgba(234,235,228,.05)}
+.prev .btn{align-self:flex-start;padding:10px 18px;border-radius:999px;background:var(--cream);color:var(--green);font-weight:700;font-size:14px;cursor:default}
+.chipsel{display:flex;gap:8px;flex-wrap:wrap}
+.kd .chipsel button{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.06);font-size:13px}
+.kd .chipsel button[aria-pressed="true"]{background:var(--cream);color:var(--green);font-weight:600;border-color:var(--cream)}
+.io{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.io div{padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(234,235,228,.07);font-size:14px}
+.io b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt);font-weight:600;margin-bottom:3px}
+@media (max-width:700px){.io{grid-template-columns:1fr}}
+.score{list-style:none;margin:0;padding:0}
+.score li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(234,235,228,.12);font-size:14.5px}
+.score li:last-child{border-bottom:0}
+.kick{counter-reset:k;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.kick li{counter-increment:k;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:17px;letter-spacing:-.02em;font-weight:600}
+.kick li::before{content:counter(k);width:34px;height:34px;border-radius:50%;background:var(--terra);display:grid;place-items:center;font-size:15px}
+.kd details.more>summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none} .kd details.more>summary::-webkit-details-marker{display:none}
+.kd details.more>summary::before{content:"+ "} .kd details.more[open]>summary::before{content:"– "}
+.kd details.more>div{padding-top:10px;color:rgba(234,235,228,.86);font-size:14px;display:flex;flex-direction:column;gap:8px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.c2,.c3{grid-template-columns:1fr}}
+@media (max-width:560px){.flow .paths{margin-top:10px}}
+.kd .lnk{align-self:flex-start;background:none;border:0;padding:0;color:var(--terra-lt);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.caps{display:flex;gap:8px;flex-wrap:wrap}
+.caps span{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(234,235,228,.07);font-size:13px}
+#flow2 .fn{cursor:default} #flow2 .fn:hover{background:rgba(234,235,228,.09)} #flow2 .fn.start:hover{background:var(--cream)} #flow2 .fn.win:hover{background:rgba(142,214,174,.2)}
+#flow2 .paths .fn{border-radius:26px}
+.score .sub{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt);font-weight:600;padding-top:16px;border-bottom:0}
+.trk{gap:0;padding:24px 20px} .trk>.tag{align-self:center} .trk>h3{font-size:21px;font-weight:700;text-align:center;margin:12px 0 18px;max-width:22ch;min-height:3.3em;display:flex;align-items:center}
+.step{width:100%;max-width:420px;text-align:center;padding:13px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(234,235,228,.09);display:flex;flex-direction:column;gap:4px;align-items:center}
+.step small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-lt);font-weight:600}
+.step b{font-size:16px;letter-spacing:-.02em} .step span{font-size:13px;color:var(--muted);line-height:1.35}
+.step .caps{justify-content:center;margin-top:4px} .step .caps span{color:var(--cream);background:rgba(234,235,228,.14)}
+.step.win{background:rgba(142,214,174,.2);border-color:var(--good)}
+#engine .acc .body b{color:var(--cream)}
+.kd .tr{background:rgba(6,33,28,.93);padding:26px 28px;gap:18px;text-align:left}
+.tr h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--terra-lt);font-weight:700}
+.tr>div>h3,.tr>h3{font-size:24px;font-weight:700} .tr p{font-size:15.5px;line-height:1.55;color:var(--cream);max-width:72ch}
+.tr-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.tr-grid{grid-template-columns:1fr}}
+.tr-main{display:flex;flex-direction:column;gap:22px}
+.ch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;max-width:72ch}
+.ch li{padding-left:14px;border-left:3px solid var(--terra);font-size:15.5px;line-height:1.55}
+.sample{background:var(--cream);color:var(--green);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.sample h4{color:#A8401F} .kd .sample p{color:var(--green);font-size:15.5px}
+.tr .todo div span{font-size:15px;line-height:1.55} .tr .todo li{grid-template-columns:140px minmax(0,1fr)}
+@media (max-width:480px){.tr .todo li{grid-template-columns:1fr}}
+.tr .kick li{font-size:16px}
+body.t-engine .pager{opacity:.6} body.t-engine #per-lbl::before{content:"Results · "}
+.src-note{color:var(--muted);font-size:12.5px;padding:0 6px}
+</style>
+<section class="view" id="engine">
+  <h2>Campaign plan</h2>
+  <p class="lede" style="color:var(--cream);font-size:19px;font-weight:600;letter-spacing:-.02em;max-width:40ch">How we'll book residential work and win commercial maintenance agreements</p>
+  <div class="grid c2">
+    <div class="card glass tr"><h4>For homeowners</h4><p>We'll start with the repair customers and open estimates Watkins already has. We'll also use a real local job to reach neighbors who are deciding whether to repair or replace their system.</p></div>
+    <div class="card glass tr"><h4>For commercial</h4><p>We'll introduce Marc to the people who choose HVAC contractors for local buildings. The first goal is a conversation about the property. The next is a site visit and a written maintenance proposal, with a direct route to Watkins for urgent repairs or planned replacements.</p></div>
+  </div>
+
+  <div class="card glass tr" id="c-res">
+    <div><h4>Track 1 · Residential</h4><h3>Help homeowners decide whether to repair or replace</h3></div>
+    <div class="tr-grid">
+      <div class="tr-main">
+        <div><h4>What the homeowner sees</h4><p><strong>"Before you pay for another HVAC repair."</strong> We'll turn one local installation into a short video. A Watkins technician explains what went wrong, what could have been repaired and why the homeowner chose replacement. Where the original decision isn't documented, we'll use the footage to show the work and record a separate repair-or-replace Q&amp;A.</p></div>
+        <div><h4>How we reach people</h4>
+          <ul class="ch">
+            <li><b>Email and phone.</b> Kobus selects 15 eligible past customers from Housecall Pro. Kathy checks how a recent repair is holding up or whether an installation customer needs maintenance. The original estimator follows up on each verified open quote.</li>
+            <li><b>Facebook, Instagram and Google Maps.</b> We'll post the video on Watkins' Facebook page and share the explanation on its free Google Business Profile. Paid Facebook and Instagram ads, bought through Meta, show the clip to more nearby homeowners.</li>
+            <li><b>Google Search ads.</b> A homeowner searching "HVAC repair Beaufort" can call for service. Someone searching "heat pump replacement Beaufort" lands on the replacement page and can request an estimate.</li>
+            <li><b>Partner referrals and postcards.</b> Once we see paid jobs and have appointment openings, we'll give one local partner a referral link and test a funded postcard route near booked work.</li>
+          </ul>
+        </div>
+        <div><h4>What happens when someone responds</h4><p>Kathy sends a breakdown to dispatch, an estimate question to its estimator, or books a planned visit. After eligible work, the technician offers the maintenance plan. Kathy records the outcome in Housecall Pro.</p></div>
+      </div>
+      <div class="sample"><h4>Example email from Kathy</h4><p>"How has your system been running since we were out in [month]? If the same issue has come back, reply here and I'll have a technician call you about your options."</p></div>
+    </div>
+  </div>
+
+  <div class="card glass tr" id="c-com">
+    <div><h4>Track 2 · Commercial</h4><h3>Win recurring maintenance work for local buildings</h3></div>
+    <div class="tr-grid">
+      <div class="tr-main">
+        <div><h4>What the property manager sees</h4><p><strong>"Who looks after the HVAC equipment at your properties?"</strong> We'll introduce Marc Corlett, Watkins' NATE- and EPA-certified technician, and offer a site visit. Marc can review what the building needs and help price a maintenance agreement around its equipment.</p></div>
+        <div><h4>How we reach people</h4>
+          <ul class="ch">
+            <li><b>Existing business customers.</b> Kathy introduces Marc to the person who schedules service and asks whether additional buildings or equipment need coverage.</li>
+            <li><b>Direct email and phone.</b> Kobus researches 50 local businesses, starting with property managers and commercial property owners in Beaufort, Bluffton, Hilton Head Island and Jasper County. We'll identify who chooses the contractor, send a short email and give Kathy a small batch of contacts to call. The invitation is a short conversation about the property.</li>
+            <li><b>Google Search ads and Watkins' website.</b> Once the commercial budget is approved, we'll test searches such as "commercial rooftop unit repair Beaufort" and "commercial HVAC maintenance Bluffton." Watkins' commercial page already covers repairs, quarterly maintenance and replacements. Kobus will test its inquiry path with MAKE Digital, which handles the pages.</li>
+            <li><b>Unpaid Facebook and Google Maps posts.</b> We'll publish a short introduction to Marc and an approved example of the equipment he services. A manager who looks up Watkins after receiving an email can see who would come to the building.</li>
+          </ul>
+        </div>
+        <div><h4>What happens when a business responds</h4><p>Kathy records the property, the decision-maker and the need. An urgent repair goes to dispatch. For maintenance, Marc walks the property and Watkins sends a written scope, schedule and price. A planned replacement goes to the estimator. If the manager already has a contractor, Kathy asks when the agreement comes up for review.</p></div>
+      </div>
+      <div class="sample"><h4>Example commercial email</h4><p><b>Subject: HVAC maintenance at [property]</b></p><p>"Hi [name], who handles HVAC maintenance for [property]? Our commercial technician, Marc Corlett, services rooftop units and refrigeration equipment here in the Lowcountry. If you're reviewing coverage for the building, would a short visit with Marc be useful? We can put together a maintenance price for the equipment you want covered."</p></div>
+    </div>
+  </div>
+
+  <div class="card glass tr">
+    <h3>How we follow the money</h3>
+    <p>Google Analytics 4 (GA4) shows which campaigns brought people to the website and, once set up, which visitors tapped the phone number or submitted a form. Kathy uses Housecall Pro to confirm answered calls, visits, quotes and paid jobs. A Facebook video and a later Google search can help produce the same call. Count that job once.</p>
+    <p>We already count ad inquiries. In December we'll match them to bookings, estimates and paid work so we can see which marketing produces jobs.</p>
+    <div><h4>What Chris will see at review</h4>
+      <ul class="ch">
+        <li><b>Residential.</b> Qualified requests, visits booked, replacement estimates won, paid maintenance plans added, and gross profit on completed jobs. Recovered estimates are shown separately from new opportunities.</li>
+        <li><b>Commercial.</b> Businesses contacted, conversations with decision-makers, site visits, proposals, signed agreements, annual agreement value and new customers. One-time repairs and installations are shown separately.</li>
+        <li><b>Spending decision.</b> Expand the channels producing profitable work while the team has room for more visits. Outstanding quotes stay visible until the customer makes a decision.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card glass tr">
+    <h3>What happens when · proposed</h3>
+    <ul class="todo">
+      <li><span class="pill plain">December</span><div><span style="color:var(--cream)">Match the 37 paid AC-repair inquiries to calls, estimates and paid jobs wherever records allow. Check the website-to-office handoff, refresh the household list and prepare the first commercial accounts. Use the existing residential ZIPs and plan terms. Kathy identifies appointment openings and who covers missed calls. Confirm the commercial quoting terms, budget and Marc's availability.</span></div></li>
+      <li><span class="pill plain">January</span><div><span style="color:var(--cream)">Start with 15 eligible residential households, publish one technician story, and test Google Search plus Facebook and Instagram ads. Once the commercial budget, terms and site-visit capacity are agreed, start with existing business relationships and the first batch of the 50-account list.</span></div></li>
+      <li><span class="pill plain">February–March</span><div><span style="color:var(--cream)">Expand residential outreach, test one referral partner and one funded mail route, and review paid jobs. For commercial, work the remaining accounts in batches, follow up on quotes and review signed agreements. Increase spending where job margins and staffing support it.</span></div></li>
+    </ul>
+  </div>
+
+  <div class="grid c2">
+    <div class="card glass tr">
+      <h3>Budget</h3>
+      <ul class="ch">
+        <li><b>Residential ad test · proposed.</b> $750 per month: $500 Google Search and $250 Facebook and Instagram. Print and postage are separate.</li>
+        <li><b>Commercial · to be agreed.</b> A separate budget. We'll size the first outreach batch and paid search test around the site visits Marc can take.</li>
+      </ul>
+    </div>
+    <div class="card glass tr">
+      <h3>What we need from Chris</h3>
+      <ol class="kick">
+        <li>What gross margins should we use for residential jobs and commercial service or agreements?</li>
+        <li>What monthly budget can we use for the commercial campaign?</li>
+        <li>How many commercial site visits can Marc take each week?</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card glass tr">
+    <h3>More detail</h3>
+    <div class="acc">
+      <details><summary><span>Results so far</span></summary><div class="body">
+        <p><b>55%</b> of historical job revenue came from installations and equipment, across 186 jobs (September 2026 assessment).</p>
+        <p><b>37 inquiries</b> from paid AC repair ads, Sep 12 – Dec 10: 35 Meta, 2 Google Search. Booked and paid job counts are not yet known. $14.18 was one Meta ad's cost per platform result.</p>
+        <p><b>27 Facebook posts</b>, Sep 10 – Dec 9. Installation posts reportedly reached about 240–290 viewers.</p>
+        <p><b>295 email sends, 1 reply</b>, across three touches to inactive customers. The reply came from someone who had moved.</p>
+        <p>33% of customers with a recent maintenance visit bought equipment, against 16% without one. That is an association, not proof of cause. Among customers with a known source, 55% were referrals. Source was known on 143 of 2,001 historical customer records.</p>
+      </div></details>
+      <details><summary><span>Residential: who we contact, in order</span></summary><div class="body">
+        <p><b>Open estimates.</b> The estimator confirms the proposal is still open and asks: "What would you like us to explain about the options, the scope or the timing?" These are counted as recovered estimates, not new leads.</p>
+        <p><b>Repeat repairs.</b> For customers with a verified repair history and no open job, Kathy checks how the repair is holding up. The technician decides what, if anything, is needed.</p>
+        <p><b>New households.</b> A local post, search result, partner introduction or postcard: "Facing another HVAC repair? See what a Beaufort technician checks before recommending replacement." We do not cold email, text or call homeowners.</p>
+        <div class="tbl"><table style="min-width:680px;color:var(--cream)">
+          <thead><tr><th>Audience</th><th>Entry test</th><th>Offer</th><th>Owner</th></tr></thead>
+          <tbody>
+            <tr><td><b>Open replacement estimates</b></td><td>Estimates export with status and owner.</td><td>The estimator's call.</td><td>The estimator</td></tr>
+            <tr><td><b>65 priority customers</b></td><td>Prior installation, repeated repairs or lapsed maintenance.</td><td>Check-in, maintenance check or renewal.</td><td>Kathy</td></tr>
+            <tr><td><b>67 one-repair and 65 quote/add-on</b></td><td>Documented prior work.</td><td>A question about that work.</td><td>Angelica checks, Kathy decides</td></tr>
+            <tr><td><b>"New List": 129 records</b></td><td>119 in target ZIPs. Confirm origin and eligibility.</td><td>An accurate introduction.</td><td>Angelica and Kathy</td></tr>
+            <tr><td><b>Legacy: 679 records</b></td><td>Validated in small batches.</td><td>Postal mail, where the address is eligible.</td><td>Angelica and Kathy</td></tr>
+            <tr><td><b>New households</b></td><td>One route near recent paid work.</td><td>A postcard or partner introduction.</td><td>Angelica maps, Kathy confirms</td></tr>
+          </tbody>
+        </table></div>
+        <p>Counts are from the September assessment. 240 households had a maintenance visit in the preceding year and 148 carried maintenance tags; paid agreements will be reconciled in December.</p>
+      </div></details>
+      <details><summary><span>Residential: one example week</span></summary><div class="body">
+        <p><b>Monday.</b> Kathy shares approved ZIPs and available appointments.</p>
+        <p><b>Tuesday.</b> The technician records what failed, what could be repaired and why that option was chosen.</p>
+        <p><b>Wednesday.</b> The case and a short FAQ go on the service page, with a Facebook clip and a Google Business Profile post.</p>
+        <p><b>Thursday.</b> Angelica uses it in the eligible customer queue. Mayowa tests the clip in one Meta ad.</p>
+        <p><b>Friday.</b> We review inquiries, calls answered, visits booked and open questions.</p>
+        <p><b>After the job.</b> The technician offers an eligible nonmember the plan. The customer gets a review request and a referral link.</p>
+      </div></details>
+      <details><summary><span>Commercial: services and territory</span></summary><div class="body">
+        <p><b>Three focus areas.</b> Service and emergency repairs. Preventive maintenance agreements, which is the priority. Installations and replacements, including rooftop units, VRF, refrigeration and DOAS.</p>
+        <p><b>What Marc services.</b> Commercial diagnostics, service, repairs and installations; VRF/VRV and multi-zone systems; DOAS; commercial and industrial refrigeration; rooftop units and packaged systems; controls and troubleshooting; preventive maintenance and equipment optimization.</p>
+        <p><b>Territory.</b> Beaufort, Bluffton, Hilton Head Island, Jasper County and surrounding areas.</p>
+      </div></details>
+      <details><summary><span>How we use AI</span></summary><div class="body">
+        <p>Kobus will use AI to sort verified service records, spot repeat repairs and help research which businesses manage commercial properties. It will draft outreach from those facts. Angelica checks the records and contacts, Kathy handles replies, and the technicians approve technical claims and prices.</p>
+      </div></details>
+    </div>
+  </div>
+  <p class="src-note">Sources: Watkins Customer &amp; Jobs Assessment, September 22, 2026; September–December 2026 Digital Marketing Report; Watkins Mechanical Campaign Strategy; Chris Watkins' "Added service scope" email, October 24, 2026, and follow-up about MAKE Digital, October 30. Current commercial service page: <a href="https://watkinsmechanical.net/commercial-and-industrial-hvac/">watkinsmechanical.net/commercial-and-industrial-hvac</a></p>
+</section>
+</main>
+<footer class="foot"><span>Prepared by Kobus Digital. Meta figures are from Meta Business Suite and may still change.</span></footer>
+</div>
+
+<style>
+/* liquid glass for charts and inner panels */
+.donut svg{width:190px;height:190px}
+.legend i{background-image:none!important;box-shadow:none!important;border:0!important}
+.legend i{background-image:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,0) 60%);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 10px rgba(234,235,228,.2);border:1px solid rgba(234,235,228,.35)}
+.legend div{padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:linear-gradient(140deg,rgba(234,235,228,.1),rgba(234,235,228,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.hbar .track{height:20px;background:linear-gradient(180deg,rgba(0,0,0,.18),rgba(234,235,228,.08));border:1px solid var(--line);box-shadow:inset 0 2px 5px rgba(0,0,0,.25);padding:2px}
+.hbar .fill{background:linear-gradient(180deg,rgba(246,168,136,.95),rgba(198,85,53,.7));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(0,0,0,.2),0 0 16px rgba(198,85,53,.55)}
+.hbar .fill.alt{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(234,235,228,.6));box-shadow:inset 0 1px 0 #fff,0 0 14px rgba(234,235,228,.4)}
+.hbar .fill.dim{background:linear-gradient(180deg,rgba(234,235,228,.5),rgba(234,235,228,.2));box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.split{height:40px;border-radius:14px;padding:3px;gap:3px;background:rgba(0,0,0,.15);box-shadow:inset 0 2px 5px rgba(0,0,0,.25)}
+.split div{border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.2)}
+.split .a{background:linear-gradient(180deg,rgba(246,168,136,.95),rgba(198,85,53,.7));flex:55.6;width:auto}
+.split .b{background:linear-gradient(180deg,rgba(234,235,228,.3),rgba(234,235,228,.12));flex:44.4;width:auto}
+.say li,.facts div,.tl-detail{background:linear-gradient(140deg,rgba(234,235,228,.12),rgba(234,235,228,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.15)}
+.tl .bar{height:10px;top:42px;background:linear-gradient(90deg,rgba(198,85,53,.85),rgba(234,235,228,.7));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 14px rgba(198,85,53,.4)}
+.tl button{background:linear-gradient(140deg,rgba(234,235,228,.35),rgba(8,44,38,.7));box-shadow:inset 0 1px 0 rgba(255,255,255,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tl button[aria-pressed="true"]{background:linear-gradient(140deg,#F6A888,#C65535);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 0 0 6px rgba(198,85,53,.3),0 0 18px rgba(198,85,53,.7)}
+.calc input[type=number]{background:linear-gradient(140deg,rgba(234,235,228,.1),rgba(234,235,228,.03));box-shadow:inset 0 2px 5px rgba(0,0,0,.2)}
+</style>
+<style>
+.frost{background:rgba(234,235,228,.17);border-color:rgba(255,255,255,.32);-webkit-backdrop-filter:blur(34px) saturate(120%);backdrop-filter:blur(34px) saturate(120%);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 14px 40px rgba(0,0,0,.2);gap:18px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(234,235,228,.78)}
+.big{font-size:38px;font-weight:600;letter-spacing:-.04em;line-height:1.15}
+.units{display:flex;align-items:flex-end;gap:clamp(3px,.6vw,8px);height:64px}
+.units i{flex:1;height:100%;border-radius:3px;background:var(--terra-lt)}
+.units i.g{background:var(--cream)}
+.prog{position:relative;height:36px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(234,235,228,.1);overflow:hidden;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:12.5px}
+.prog .pf{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,rgba(198,85,53,.95),rgba(198,85,53,.55));border-radius:11px}
+.prog span{position:relative}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.26);background:rgba(234,235,228,.08);font-size:13px}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--terra-lt)} .chip i.g{background:var(--cream)} .chip i.z{background:rgba(234,235,228,.3)}
+</style>
+<style>
+.ring{position:relative;width:200px;height:200px;flex:none;border-radius:50%;--m:radial-gradient(closest-side,transparent 59.5%,#000 60.5%,#000 99%,transparent 100%)}
+.ring .rf,.ring .rs,.ring::before{content:"";position:absolute;inset:0;border-radius:50%;-webkit-mask:var(--m);mask:var(--m)}
+.ring .rf{background:conic-gradient(rgba(240,104,58,.5) 0 340deg,rgba(255,255,255,.03) 340deg 343deg,rgba(255,255,255,.55) 343deg 357deg,rgba(255,255,255,.03) 357deg);
+  -webkit-backdrop-filter:blur(5px) saturate(240%) brightness(1.5);backdrop-filter:blur(5px) saturate(240%) brightness(1.5)}
+.ring .rs{background:radial-gradient(120% 90% at 28% 12%,rgba(255,255,255,.5),rgba(255,255,255,0) 52%),radial-gradient(90% 70% at 78% 96%,rgba(255,200,170,.3),rgba(255,255,255,0) 55%),linear-gradient(180deg,rgba(255,255,255,0) 55%,rgba(0,0,0,.2));pointer-events:none}
+.ring::before{z-index:1;pointer-events:none;background:radial-gradient(closest-side,transparent 60%,rgba(255,255,255,.75) 61.5%,rgba(255,255,255,0) 66%,rgba(255,255,255,0) 91%,rgba(255,255,255,.9) 97.5%,rgba(255,255,255,.2) 100%);opacity:.75}
+.ring::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.45),0 16px 36px rgba(0,0,0,.3),0 0 34px rgba(240,104,58,.35)}
+.ring .rc{position:absolute;inset:20%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:0 0 0 1px rgba(255,255,255,.4),inset 0 8px 16px rgba(0,0,0,.28),inset 0 -2px 6px rgba(255,255,255,.12)}
+.ring .rc b{font-size:40px;letter-spacing:-.04em;line-height:1} .ring .rc span{font-size:12px;color:var(--muted);margin-top:4px}
+</style>
+<script>
+(function(){
+  var doc=document, ids=['overview','ads','email','social','timeline','next','engine'];
+  doc.documentElement.classList.add('js');
+  var periods=[{label:'Sep 12 \u2013 Dec 10, 2026',next:false},{label:'Dec 11 onward \u00b7 in progress',next:true}], p=0;
+  function show(){
+    var h=location.hash.slice(1); if(ids.indexOf(h)<0) h='overview';
+    ids.forEach(function(id){doc.getElementById(id).classList.toggle('on',id===h)});
+    doc.body.classList.toggle('t-engine',h==='engine');
+    doc.getElementById('hdr-sub').textContent=h==='engine'?'Proposed campaign \u2022 January\u2013March 2027':'Launch period results';
+    doc.querySelectorAll('#tabs a').forEach(function(a){
+      if(a.getAttribute('href')==='#'+h){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')});
+  }
+  addEventListener('hashchange',show); show();
+  function period(){
+    doc.getElementById('per-lbl').textContent=periods[p].label;
+    doc.getElementById('per-prev').disabled=p===0;
+    doc.getElementById('per-next').disabled=p===periods.length-1;
+    doc.body.classList.toggle('period-next',periods[p].next);
+  }
+  doc.getElementById('per-prev').addEventListener('click',function(){if(p>0){p--;period();location.hash='overview'}});
+  doc.getElementById('per-next').addEventListener('click',function(){if(p<periods.length-1){p++;period();location.hash='next'}});
+  period();
+
+  var ev=[
+    ['Sep 10 \u00b7 Organic reporting window opens','The 27 Facebook posts counted in this report were published from Sep 10 to Dec 9.'],
+    ['Sep 12 \u00b7 Paid ad reporting begins','Meta figures on this page run from Sep 12: $842.27 spent, 63,591 impressions and an average CPM of $13.25 by Dec 10.'],
+    ['Nov 13 \u00b7 Your best ad goes live','The AC repair dynamic product ad launches. By Dec 10 it had spent $468.09, reached 10,006 accounts and produced 33 results at $14.18 each.'],
+    ['Dec 10 \u00b7 Reporting period closes','37 paid leads in total: 35 from Meta and 2 from Google Search. 295 re-engagement emails sent, with emails 4 and 5 still to go.']
+  ];
+  var det=doc.getElementById('tl-detail');
+  doc.querySelectorAll('#tl button').forEach(function(b){
+    b.addEventListener('click',function(){
+      doc.querySelectorAll('#tl button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      var e=ev[+b.dataset.i]; det.textContent='';
+      var t=doc.createElement('b'); t.textContent=e[0]; var s=doc.createElement('span'); s.textContent=e[1];
+      det.appendChild(t); det.appendChild(s);
+    });
+  });
+
+
+  var EN={
+    story:['One approved local installation',[['Start with','The reported Habersham installation footage, as a candidate story.'],['Ask the technician','What the homeowner noticed, what was checked and why the option was chosen.'],['If the decision was never documented','Use the footage to show workmanship and record a separate technician Q&A for general advice.'],['Rule','Publish only confirmed facts and approved images. Never invent a diagnosis, price, savings figure, customer quote or before-and-after result.']]],
+    est:['Existing estimate',[['Trigger','The estimator verifies the proposal is still open.'],['Message','"What would you like us to explain about the options, the scope or the timing?"'],['Action','Request the estimator\u2019s call.'],['Outcome','Recovered estimate, won or lost.'],['Rule','An existing estimate is recovered pipeline. It is not counted as a new marketing lead.']]],
+    rep:['Repeat repair',[['Trigger','Verified repair history, an eligible contact, and no open job or estimate.'],['Message','"How has your system run since we visited in [verified month]? If the same issue is back, reply here and I\u2019ll arrange a call with a technician."'],['Action','Kathy checks whether the original problem returned.'],['Outcome','A service visit. The technician may recommend a repair, a replacement discussion or no additional work.']]],
+    'new':['New household',[['Trigger','A homeowner sees the job in a local post, search, partner introduction or neighborhood mailer.'],['Message','"Facing another HVAC repair? See what a Beaufort technician checks before recommending replacement."'],['Action','The homeowner asks for a visit.'],['Outcome','A new qualified request, once the homeowner raises a hand.'],['Rule','No cold consumer email, SMS or calls. A mail route is an audience until someone responds.']]],
+    kathy:['Kathy\u2019s office',[['First questions','"What\u2019s happening with the system? Have we looked at it before? What prompted you to call today?"'],['Routing','A system-down call goes to dispatch, an estimate question to its estimator and a plan inquiry to Kathy.'],['Records','The request, its source and what influenced it.']]],
+    hcp:['Outcome in Housecall Pro',[['What is recorded','A technician visit or estimate review, linked to the job and the invoice.'],['After completion','A neutral review request and an optional referral link. The next job can supply the next approved story.']]]
+  };
+  function setDet(k){
+    var e=EN[k], dl=doc.getElementById('det-dl'); doc.getElementById('det-t').textContent=e[0]; dl.textContent='';
+    e[1].forEach(function(r){var w=doc.createElement('div'),dt=doc.createElement('dt'),dd=doc.createElement('dd');dt.textContent=r[0];dd.textContent=r[1];w.appendChild(dt);w.appendChild(dd);dl.appendChild(w)});
+  }
+  doc.querySelectorAll('#flow .fn').forEach(function(b){
+    b.addEventListener('click',function(){
+      doc.querySelectorAll('#flow .fn').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      setDet(b.dataset.k);
+    });
+  });
+  doc.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){doc.getElementById(b.dataset.go).scrollIntoView({behavior:'smooth',block:'start'})})});
+  var PV=[['Call (843) 476-6970','For a system that is down.'],['Request a visit','For a homeowner weighing options.'],['Request the estimator\u2019s callback','For a homeowner with an open estimate.'],['See the maintenance plan','Routes to the maintenance page. Confirm actual paid coverage.']];
+  doc.querySelectorAll('#pv-sel button').forEach(function(b){
+    b.addEventListener('click',function(){
+      doc.querySelectorAll('#pv-sel button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      var v=PV[+b.dataset.i]; doc.getElementById('pv-btn').textContent=v[0]; doc.getElementById('pv-note').textContent=v[1];
+    });
+  });
+
+  var SPEND=842.27, LEADS=35, rate=doc.getElementById('rate'), job=doc.getElementById('job');
+  function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+  function calc(){
+    var r=+rate.value/100, jobs=LEADS*r, v=parseFloat(job.value);
+    doc.getElementById('rate-out').textContent=rate.value+'%';
+    doc.getElementById('o-jobs').textContent=(Math.round(jobs*10)/10).toString();
+    doc.getElementById('o-cpj').textContent=money(SPEND/jobs);
+    var w=doc.getElementById('o-rev-w');
+    if(v>0){w.hidden=false;doc.getElementById('o-rev').textContent=money(jobs*v)}else w.hidden=true;
+  }
+  rate.addEventListener('input',calc); job.addEventListener('input',calc); calc();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
